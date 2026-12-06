@@ -1,5 +1,5 @@
 {
-  "is_ad_gate_enabled": true,
+  "is_ad_gate_enabled": false,
   "ad_gate_cooldown_hours": 12,
   "click_intervals": [2, 5, 9, 12],
   "ad_networks": [

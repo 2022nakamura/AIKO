@@ -6,7 +6,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "LIVE Event",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/HOME-LIVE-EVENT.png",
     "button_playlist_url": "https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/LiveEventSports.m3u"
   },
   {  
@@ -14,7 +14,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "FOOTBALL",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/Football-MED.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/Football-MED.png",
     "button_playlist_url": "https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/Football-Live.m3u"
   },
   {  
@@ -22,7 +22,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "CRICKET",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/Cricket-MED.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/Cricket-MED.png",
     "button_playlist_url": "https://raw.githubusercontent.com/buzzinguaecn/Pizza/main/Cricket-Live.m3u"
   },
  
@@ -32,7 +32,7 @@
    "Auto_Update": "On",
     "group_name": "SPORTS",
     "button_name": "Live Sports World",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/SawaridSports450300.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/SawaridSports450300.png",
     "button_playlist_url": "https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8"
   },
   {  
@@ -40,7 +40,7 @@
     "Sync": "Off",
     "group_name": "SPORTS",
     "button_name": "SAWARID Sports",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/SAWARID-SPORTS-MED.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/SAWARID-SPORTS-MED.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/All-Sports.m3u"
   },
 
@@ -55,7 +55,7 @@
     "Sync": "On",
     "group_name": "SPORTS", 
     "button_name": "SonyLiv 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/SonyLiv.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/SonyLiv.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u"
   },
   {
@@ -63,7 +63,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "SonyLiv 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/SonyLiv.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/SonyLiv.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/kajju027/SonyLiv-Events-Json/refs/heads/main/sonyliv.m3u"
   },
   
@@ -73,7 +73,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "TAPMAD",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/TAPMAD.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/TAPMAD.jpg",
     "button_playlist_url": "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7cd/raw/tapmad_bd.m3u"
   },  
   {  
@@ -81,7 +81,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "Willow",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/Willow.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/Willow.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
   },
   {  
@@ -106,7 +106,7 @@
     "Sync": "Off",
     "group_name": "SPORTS",
     "button_name": "TNT SPORTS Network",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/TNT-SPORTS.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/TNT-SPORTS.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/SPORTS/TNT"
   },
 
@@ -115,7 +115,7 @@
     "Sync": "Off",
     "group_name": "SPORTS",
     "button_name": "Bein Sports",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/Bein%20Sports.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/Bein%20Sports.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/SPORTS/Bein%20Sports.m3u"
   },
   { 
@@ -123,7 +123,7 @@
     "Sync": "Off",
     "group_name": "SPORTS",
     "button_name": "PRIME Sports",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/AmazonPrimeSports.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/AmazonPrimeSports.png",
     "button_playlist_url": "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.m3u"
   },
   
@@ -132,7 +132,7 @@
     "Sync": "On",
     "group_name": "SPORTS",
     "button_name": "CricHD",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/CricHD.jpeg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/CricHD.jpeg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/CRICHD.m3u"
   },
   
@@ -141,7 +141,7 @@
     "Sync": "Off",
     "group_name": "SPORTS",
     "button_name": "TOD by Bein",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/TOD%20by%20beIN%20-%201.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/TOD%20by%20beIN%20-%201.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/SPORTS/TOD%20by%20Bein.m3u"
   },
   { 
@@ -149,7 +149,7 @@
     "Sync": "Off",
     "group_name": "SPORTS",
     "button_name": "RACER",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/RACER%20NETWORK.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/RACER%20NETWORK.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/SPORTS/Racer.m3u"
   },
   {
@@ -175,7 +175,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Zee5",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Zee5.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Zee5.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Zee5.m3u"
     },
     {
@@ -183,7 +183,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Sun Network",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Sun_TV.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Sun_TV.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Sun-Network.m3u"
     },
     {
@@ -191,7 +191,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "All Movies Channels",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/ALL_Movies.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/ALL_Movies.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/All%20Movie%20Channel.m3u"
     },
     {
@@ -199,7 +199,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Xumo Network",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Xumo.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Xumo.jpg",
     "button_playlist_url": "https://iptv-scraper-zilla.pages.dev/xumo_playlist.m3u"
   },
   {
@@ -207,7 +207,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Tubi Network",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Tubi.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Tubi.png",
     "button_playlist_url": "https://iptv-scraper-zilla.pages.dev/tubi_playlist.m3u"
   },
   {
@@ -215,7 +215,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "MBC شاهد",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/MBC%20SHAHID.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/MBC%20SHAHID.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/MBC SHAHID.m3u"
   },
   {
@@ -223,7 +223,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Rakuten",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Rakuten.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Rakuten.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/raid35/channel-links/main/Rakuten.m3u"
   },
   {
@@ -231,7 +231,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Roku Channel",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/IMG_20260914_005406.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/IMG_20260914_005406.png",
     "button_playlist_url": "https://github.com/BuddyChewChew/app-m3u-generator/raw/refs/heads/main/playlists/roku_all.m3u"
   },
   {
@@ -239,7 +239,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "Bein Netwoek",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/Bein%20Media.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/Bein%20Media.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/SPORTS/Bein%20Media.m3u"
   },
   {
@@ -257,7 +257,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "OSN Arabic 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/OSN.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/OSN.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/siksa40/xPola-Player/main/nov-osn.m3u"
   },
   {
@@ -265,7 +265,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "OSN Arabic 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/OSN.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/OSN.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/siksa40/xPola-Player/main/OSN.m3u"
   },
   {
@@ -297,7 +297,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "JagoBD",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/JagoBD.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/JagoBD.png",
     "button_playlist_url": "https://raw.githubusercontent.com/sm-monirulislam/jago_bd_auto_update_playlist-/refs/heads/main/jago_bd.m3u"
   },
   
@@ -306,7 +306,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "BD ORBIT WIFI USERS",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/OrbitWifi.jpeg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/OrbitWifi.jpeg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/BD_Orbit_Wifi.m3u"
   },
   {
@@ -314,7 +314,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "BD ANTARANGA WIFI USERS",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/Antaranga.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/Antaranga.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/WIFI/Antaranga"
   },
   {
@@ -322,7 +322,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "BD ISP WIFI SERVER USERS",
-    "button_image_url": "https://github.com/samnite2290/img/blob/gh-pages/HOME/BDISPServer.png?raw=true",
+    "button_image_url": "https://github.com/2022nakamura/IMG/blob/gh-pages/HOME/BDISPServer.png?raw=true",
     "button_playlist_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/new_isp.m3u"
   },
   {
@@ -330,7 +330,7 @@
     "Sync": "Off",
     "group_name": "OTT PLATFORMS",
     "button_name": "BD CONNECT 3 WIFI USERS",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/Connect3.jpeg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/Connect3.jpeg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/WIFI/Connect 3"
   },
 
@@ -368,7 +368,7 @@
     "Sync": "Off",
     "group_name": "CARTOON & DOCUMENTARY",
     "button_name": "Documentary",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Documentary_TV.jpeg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Documentary_TV.jpeg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Documentary.m3u"
   },  
   {
@@ -376,7 +376,7 @@
     "Sync": "Off",
     "group_name": "CARTOON & DOCUMENTARY",
     "button_name": "Cartoon TV",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/CartoonTVsml.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/CartoonTVsml.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Cartoon.m3u"
   },  
 
@@ -461,7 +461,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Arabic Channel",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/HOME/20261018_005029.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/HOME/20261018_005029.jpg",
     "button_playlist_url": "https://ounben.com/m3u/arab_tv.m3u"
   },
   {  
@@ -480,7 +480,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Arabic 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Saudi_Arabia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Saudi_Arabia.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Arabic.m3u"
   },
   { 
@@ -488,7 +488,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Arabic 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Saudi_Arabia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Saudi_Arabia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/refs/heads/main/LiveTV/Arabic/LiveTV.m3u"
   },
   { 
@@ -496,7 +496,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Bangladeshi",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Bangladesh.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Bangladesh.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Bangla-BD-IND.m3u"
   },
   
@@ -611,7 +611,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Arab Emirates",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/UnitedArabEmirates.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/UnitedArabEmirates.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Arab-Emirates.m3u"
   },
   
@@ -645,7 +645,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Belgium",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Belgium.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Belgium.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/be.m3u"
   },
   {
@@ -653,7 +653,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Burkina Faso",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Burkina%20Faso.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Burkina%20Faso.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/bf.m3u"
   },
   {
@@ -661,7 +661,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Bulgaria",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Bulgaria.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Bulgaria.png",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/bg.m3u"
   },
   {
@@ -669,7 +669,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Bahrain",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Bahrain.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Bahrain.png",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/bh.m3u"
   },
   
@@ -678,7 +678,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Benin",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Benin.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Benin.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/bj.m3u"
   },
   {
@@ -686,7 +686,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Brunei",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Brunei.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Brunei.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/bn.m3u"
   },
   {
@@ -694,7 +694,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Bolivia",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Bolivia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Bolivia.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/bo.m3u"
   },
   {
@@ -702,7 +702,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Brazil 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Brazil.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Brazil.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/br.m3u"
   },
   {
@@ -710,7 +710,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Brazil 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Brazil.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Brazil.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Brazil/LiveTV.m3u"
   },
   
@@ -754,7 +754,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Canada",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Canada.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Canada.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Canada/LiveTV.m3u"
   },
 
@@ -796,7 +796,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Croatia",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Croatia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Croatia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_croatia.m3u8"
   },
   {
@@ -804,7 +804,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Cyprus",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Cyprus.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Cyprus.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_cyprus.m3u8"
   },
   {
@@ -812,7 +812,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Czech",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Czech.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Czech.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_czech_republic.m3u8"
   },
   {
@@ -820,7 +820,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Denmark",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Denmark.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Denmark.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_denmark.m3u8"
   },
   {
@@ -836,7 +836,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Egypt 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Egypt.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Egypt.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Egypt/LiveTV.m3u"
   },
   {
@@ -844,7 +844,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Egypt 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Egypt.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Egypt.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_egypt.m3u8"
   },
   {
@@ -852,7 +852,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Estonia",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Estonia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Estonia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_estonia.m3u8"
   },
 
@@ -870,7 +870,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Indonesia 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Indonesia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Indonesia.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Indonesia.m3u"
   },
   {
@@ -878,7 +878,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Indonesia 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Indonesia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Indonesia.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/id.m3u"
   },
   {
@@ -886,7 +886,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Japan 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Japan.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Japan.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/TvJapan/terebi/refs/heads/main/JP.m3u"
   },
   {
@@ -894,7 +894,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Japan 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Japan.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Japan.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
   },
   {
@@ -902,7 +902,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Japan 3",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Japan.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Japan.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/TvJapan/iptv-jp/refs/heads/main/jp_relay.m3u"
   },
   {
@@ -910,7 +910,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Kazakhstan",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Kazakhstan.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Kazakhstan.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/kz.m3u"
   },
   {
@@ -918,7 +918,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Kenya",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Kenya.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Kenya.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_kenya.m3u8"
   },
   {
@@ -926,7 +926,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Korea 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Korea.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Korea.png",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_korea.m3u8"
   },
   {
@@ -934,7 +934,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Korea 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Korea.png",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Korea.png",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
   },
   {
@@ -950,7 +950,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Mexico",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Mexico.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Mexico.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/mx.m3u"
   },
   {
@@ -958,7 +958,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Netherlands",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Netherlands.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Netherlands.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/nl.m3u"
   },
   {
@@ -966,7 +966,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Moldova",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Moldova.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Moldova.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_moldova.m3u8"
   },
 
@@ -983,7 +983,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Peru",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Peru.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Peru.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Peru/LiveTV.m3u"
   },
   {
@@ -991,7 +991,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Peru",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Poland.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Poland.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/pl.m3u"
   },
   {
@@ -999,7 +999,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Portugal 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Portugal.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Portugal.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Portugal/LiveTV.m3u"
   },
   {
@@ -1007,7 +1007,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Portugal 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Portugal.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Portugal.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/pt.m3u"
   },
   {
@@ -1015,7 +1015,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Romania",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Romania.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Romania.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/ro.m3u"
   },
   {
@@ -1023,7 +1023,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Russia",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Russia.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Russia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Russia/LiveTV.m3u"
   },
   {
@@ -1031,7 +1031,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Spain 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Spain.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Spain.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Spain/LiveTV.m3u"
   },
   {
@@ -1039,7 +1039,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Spain 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/refs/heads/gh-pages/Country/Spain.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/Country/Spain.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/es.m3u"
   },
   {
@@ -1047,7 +1047,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Turkey 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Turkey.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Turkey.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Turkey/LiveTV.m3u"
   },
   {
@@ -1055,7 +1055,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Turkey 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Turkey.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Turkey.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/tr.m3u"
   },
   {
@@ -1071,7 +1071,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "USA 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/UnitedStates.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/UnitedStates.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/USA/LiveTV.m3u"
   },
   {
@@ -1079,7 +1079,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "USA 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/UnitedStates.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/UnitedStates.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/us.m3u"
   },
   {
@@ -1087,7 +1087,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "UK 1",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/UnitedKingdom.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/UnitedKingdom.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/UK/LiveTV.m3u"
   },
   {
@@ -1095,7 +1095,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "UK 2",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/UnitedKingdom.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/UnitedKingdom.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/uk.m3u"
   },
   {
@@ -1103,7 +1103,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Ukraine",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Ukraine.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Ukraine.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/ua.m3u"
   },
   {
@@ -1111,7 +1111,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Venezuela",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Venezuela.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Venezuela.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Venezuela/LiveTV.m3u"
   },
   {
@@ -1119,7 +1119,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Vietnam",
-    "button_image_url": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/Country/Vietnam.jpg",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/Country/Vietnam.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Vietnam/LiveTV.m3u"
   },
 

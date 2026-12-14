@@ -949,9 +949,17 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Malaysia",
-    "button_image_url": "https://i.postimg.cc/wxPTCQ2V/image.jpg",
+    "button_name": "Malaysia 1",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Malaysia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Malaysia/LiveTV.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Malaysia 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Malaysia.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/my.m3u"
   },
   {
     "Auto_Update": "On",
@@ -965,9 +973,25 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
+    "button_name": "Morocco",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Morocco.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/ma.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
     "button_name": "Netherlands",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Netherlands.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/nl.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "New Zealand",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/New-Zealand.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/nz.m3u"
   },
   {
     "Auto_Update": "On",

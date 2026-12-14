@@ -709,7 +709,7 @@
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Andorra",
-    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Andorra",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Andorra.jpg",
     "button_playlist_url": "https://iptv-org.github.io/iptv/countries/ad.m3u"
   },
   {
@@ -1000,6 +1000,38 @@
     "button_name": "Estonia",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Estonia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_estonia.m3u8"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Germany",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Germany.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Greece",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Greece.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/gr.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Hong Kong",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Hong-Kong.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/hk.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Hungary",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Hungary.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/hu.m3u"
   },
 
 

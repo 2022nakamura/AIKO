@@ -39,430 +39,285 @@
 
   
   {
-    "Date & Time": "12-12-2026-01:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(12-12-2026-04:40 00 pm)",
-    "Title": "South Africa Women 🆚 India Women",
-    "Subtitle": "🏏 WOMEN'S TEST CRICKET 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-03:45 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(12-12-2026-05:35 00 pm)",
-    "Title": "Melbourne Renegades 🆚 Perth Scorchers",
-    "Subtitle": "🏆 BIG BASH LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-06:40 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Chelsea Women 🆚 London City Lionesses । Watch on FanCode",
-    "Subtitle": "🏆 ENGLISH ⚽ WOMEN'S SUPER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-web.jpg"
-  },
-  {
-    "Date & Time": "12-12-2026-06:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Levante 🆚 Deportivo Alaves । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-Web.png"
-  },
-  {
-    "Date & Time": "12-12-2026-07:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Cagliari 🆚 Venezia । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-08:25 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Borussia Dortmund 🆚 Augsburg",
-    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-08:25 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "FC Cologne 🆚 RB Leipzig",
-    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-08:25 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "VfB Stuttgart 🆚 Union Berlin",
-    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-08:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Fulham 🆚 Brentford । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-08:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Ipswich Town 🆚 Newcastle United । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-08:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(12-12-2026-10:00 00 pm)",
-    "Title": "Liverpool 🆚 Leeds United । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-09:10 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Villarreal 🆚 Rayo Vallecano । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-Web.png"
-  },
-  {
-    "Date & Time": "12-12-2026-09:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(12-12-2026-11:45 00 pm)",
-    "Title": "South Africa 🆚 Bangladesh । Watch on FanCode",
-    "Subtitle": "🏏 BANGLADESH TOUR OF SOUTH AFRICA 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-10:10 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Paris Saint-Germain 🆚 Paris FC । Watch on Tapmad",
-    "Subtitle": "🏆 FRENCH ⚽ LIGUE 1 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-10:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Lecce 🆚 Sassuolo । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-11:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-12:30 00 am)",
-    "Title": "Manchester City 🆚 Chelsea । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "12-12-2026-11:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-12:30 00 am)",
-    "Title": "Malaga 🆚 FC Barcelona । Watch on FanCode / T Sports",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png"
-  },
-  {
-    "Date & Time": "12-12-2026-11:25 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Borussia Monchengladbach 🆚 Eintracht Frankfurt",
-    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-01:40 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Como 🆚 Bologna । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-01:55 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Real Betis 🆚 Racing Club de Santander । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4247718_53004_RB_RAC_FC-Web.png"
-  },
-  {
-    "Date & Time": "13-12-2026-04:25 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-06:15 00 am)",
-    "Title": "West Indies Women 🆚 Pakistan Women । Watch on FanCode",
-    "Subtitle": "🏏 PAKISTAN WOMEN TOUR OF WEST INDIES 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-08:15 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-11:00 00 am)",
-    "Title": "Australia 🆚 New Zealand । Watch on FanCode",
-    "Subtitle": "🏆 AUSTRALIA V NEW ZEALAND TEST SERIES 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-09:10 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Uganda 🆚 Kuwait । Watch on FanCode",
-    "Subtitle": "🏆 ICC 🏏 MEN'S CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-Web.png"
-  },
-  {
-    "Date & Time": "13-12-2026-09:10 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "United Arab Emirates 🆚 Italy । Watch on FanCode",
-    "Subtitle": "🏆 ICC 🏏 MEN'S CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-Web.png"
-  },
-  {
-    "Date & Time": "13-12-2026-10:25 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Indonesia Women U19 🆚 Thailand Women U19 । Watch on SonyLIV",
-    "Subtitle": "🏆 ACC 🏏 WOMEN'S U19 ASIA CUP 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-02:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-06:45 00 pm)",
-    "Title": "India 🆚 Sri Lanka । Watch on JioHotstar",
-    "Subtitle": "🏏 INDIA TOUR OF SRI LANKA 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-02:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-04:45 00 pm)",
-    "Title": "India Women U19 🆚 Pakistan Women U19 । Watch on SonyLIV",
-    "Subtitle": "🏆 ACC 🏏 WOMEN'S U19 ASIA CUP 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-03:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "MI Emirates 🆚 Dubai Capitals । Watch on ZEE5",
-    "Subtitle": "🏆 INTERNATIONAL LEAGUE T20 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-05:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-06:30 00 pm)",
-    "Title": "Lazio 🆚 Roma । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-06:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Atletico Madrid 🆚 Valencia । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-07:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-09:00 00 pm)",
-    "Title": "Arsenal 🆚 AFC Bournemouth । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-07:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Brighton & Hove Albion 🆚 Everton । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-07:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Sunderland 🆚 Nottingham Forest । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-07:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Inter 🆚 Torino । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-08:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-09:30 00 pm)",
-    "Title": "Hoffenheim 🆚 Bayern Munich",
-    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-08:25 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Desert Vipers 🆚 Gulf Giants । Watch on ZEE5",
-    "Subtitle": "🏆 INTERNATIONAL LEAGUE T20 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-09:10 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Deportivo La Coruna 🆚 Athletic Club । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-09:55 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-11:45 00 pm)",
-    "Title": "South Africa 🆚 Bangladesh । Watch on FanCode",
-    "Subtitle": "🏏 BANGLADESH TOUR OF SOUTH AFRICA 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-10:10 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Rennes 🆚 Monaco । Watch on Tapmad",
-    "Subtitle": "🏆 FRENCH ⚽ LIGUE 1 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-10:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(13-12-2026-11:30 00 pm)",
-    "Title": "Coventry City 🆚 Aston Villa । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-10:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Parma 🆚 Fiorentina । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "13-12-2026-11:25 00 pm",
-    "multipleTimeRun": "On",
-    "multipleTime": "(14-12-2026-12:30 00 am)",
-    "Title": "Real Sociedad 🆚 Getafe । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-12:25 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Werder Bremen 🆚 Bayer Leverkusen",
-    "Subtitle": "🏆 GERMAN ⚽ BUNDESLIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-12:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(14-12-2026-02:00 00 am)",
-    "Title": "Crystal Palace 🆚 Manchester United । Watch on Toffee Live",
-    "Subtitle": "🏆 ENGLISH ⚽ PREMIER LEAGUE 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-01:40 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(14-12-2026-02:45 00 am)",
-    "Title": "Lyon 🆚 Marseille । Watch on Tapmad",
-    "Subtitle": "🏆 FRENCH ⚽ LIGUE 1 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-01:40 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Napoli 🆚 AC Milan । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-01:55 00 am",
-    "multipleTimeRun": "On",
-    "multipleTime": "(14-12-2026-03:00 00 am)",
-    "Title": "Real Madrid 🆚 Osasuna । Watch on FanCode",
-    "Subtitle": "🏆 SPANISH ⚽ LA LIGA 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-09:10 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Nepal 🆚 Canada । Watch on FanCode",
-    "Subtitle": "🏆 ICC 🏏 MEN'S CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-09:10 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Jersey 🆚 Namibia । Watch on FanCode",
-    "Subtitle": "🏆 ICC 🏏 MEN'S CRICKET WORLD CUP QUALIFIER PLAY-OFF 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
-    "Date & Time": "14-12-2026-10:25 00 am",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Sri Lanka Women U19 🆚 United Arab Emirates Women U19 । Watch on SonyLIV",
-    "Subtitle": "🏆 ACC 🏏 WOMEN'S U19 ASIA CUP 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
-    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
-  },
-  {
     "Date & Time": "14-12-2026-02:55 00 pm",
-    "multipleTimeRun": "Off",
-    "multipleTime": "",
-    "Title": "Bangladesh Women U19 🆚 Nepal Women U19 । Watch on SonyLIV",
-    "Subtitle": "🏆 ACC 🏏 WOMEN'S U19 ASIA CUP 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "multipleTimeRun": "On",
+    "multipleTime": "(14-12-2026-04:45 00 pm)",
+    "Title": "𝗕𝗮𝗻𝗴𝗹𝗮𝗱𝗲𝘀𝗵 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 🆚 𝗡𝗲𝗽𝗮𝗹 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 । Watch on T Sports",
+    "Subtitle": "𝗔𝗖𝗖 𝗪𝗼𝗺𝗲𝗻'𝘀 𝗨𝟭𝟵 𝗔𝘀𝗶𝗮 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
     "Date & Time": "14-12-2026-08:25 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(14-12-2026-10:15 00 pm)",
+    "Title": "𝗔𝗯𝘂 𝗗𝗵𝗮𝗯𝗶 𝗞𝗻𝗶𝗴𝗵𝘁 𝗥𝗶𝗱𝗲𝗿𝘀 🆚 𝗗𝘂𝗯𝗮𝗶 𝗖𝗮𝗽𝗶𝘁𝗮𝗹𝘀 । Watch on FanCode",
+    "Subtitle": "𝗜𝗻𝘁𝗲𝗿𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗟𝗲𝗮𝗴𝘂𝗲 𝗧𝟮𝟬 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251078_53162_ADKR_DC_FC-WEB.jpg"
+  },
+  {
+    "Date & Time": "14-12-2026-10:55 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Abu Dhabi Knight Riders 🆚 Dubai Capitals । Watch on ZEE5",
-    "Subtitle": "🏆 INTERNATIONAL LEAGUE T20 2026 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "𝗚𝗮𝘇𝗶𝗮𝗻𝘁𝗲𝗽 𝗙𝗞 🆚 𝗕𝗲ş𝗶𝗸𝘁𝗮ş",
+    "Subtitle": "𝗧𝘂𝗿𝗸𝗶𝘀𝗵 𝗦𝘂𝗽𝗲𝗿 𝗟𝗶𝗴 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
   {
     "Date & Time": "14-12-2026-11:25 00 pm",
     "multipleTimeRun": "Off",
     "multipleTime": "",
-    "Title": "Atalanta 🆚 Genoa । Watch on myco",
-    "Subtitle": "🏆 ITALIAN ⚽ SERIE A 2026/27 | Select 🅻🅸🆅🅴 🆂🅿🅾🆁🆃🆂 Button, Share Our Apps With Your Friends & Family.",
+    "Title": "𝗔𝘁𝗮𝗹𝗮𝗻𝘁𝗮 🆚 𝗚𝗲𝗻𝗼𝗮",
+    "Subtitle": "𝗜𝘁𝗮𝗹𝗶𝗮𝗻 𝗦𝗲𝗿𝗶𝗲 𝗔 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴𝗡𝗧 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
     "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
   },
-
+  {
+    "Date & Time": "15-12-2026-01:40 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗝𝘂𝘃𝗲𝗻𝘁𝘂𝘀 🆚 𝗠𝗼𝗻𝘇𝗮",
+    "Subtitle": "𝗜𝘁𝗮𝗹𝗶𝗮𝗻 𝗦𝗲𝗿𝗶𝗲 𝗔 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝗽𝗼𝗿𝘁 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(15-12-2026-03:00 00 am)",
+    "Title": "𝗛𝘂𝗹𝗹 𝗖𝗶𝘁𝘆 🆚 𝗧𝗼𝘁𝘁𝗲𝗻𝗵𝗮𝗺 𝗛𝗼𝘁𝘀𝗽𝘂𝗿 । Watch on tapmad",
+    "Subtitle": "𝗘𝗻𝗴𝗹𝗶𝘀𝗵 𝗣𝗿𝗲𝗺𝗶𝗲𝗿 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴𝗡𝗧 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-01:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗘𝘀𝗽𝗮𝗻𝘆𝗼𝗹 🆚 𝗖𝗲𝗹𝘁𝗮 𝗩𝗶𝗴𝗼 । Watch on FanCode",
+    "Subtitle": "𝗦𝗽𝗮𝗻𝗶𝘀𝗵 𝗟𝗮 𝗟𝗶𝗴𝗮 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4247720_53004_ESL_CEV_FC-Web.png"
+  },
+  {
+    "Date & Time": "15-12-2026-02:10 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗕𝗲𝗻𝗳𝗶𝗰𝗮 🆚 𝗦𝗖 𝗕𝗿𝗮𝗴𝗮",
+    "Subtitle": "𝗣𝗼𝗿𝘁𝘂𝗴𝘂𝗲𝘀𝗲 𝗣𝗿𝗶𝗺𝗲𝗶𝗿𝗮 𝗟𝗶𝗴𝗮 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-08:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(15-12-2026-10:45 00 am)",
+    "Title": "𝗡𝗲𝘄 𝗭𝗲𝗮𝗹𝗮𝗻𝗱 𝗪𝗼𝗺𝗲𝗻 🆚 𝗕𝗮𝗻𝗴𝗹𝗮𝗱𝗲𝘀𝗵 𝗪𝗼𝗺𝗲𝗻 । Watch on SonyLiv",
+    "Subtitle": "𝗕𝗮𝗻𝗴𝗹𝗮𝗱𝗲𝘀𝗵 𝗪𝗼𝗺𝗲𝗻 𝗧𝗼𝘂𝗿 𝗼𝗳 𝗡𝗲𝘄 𝗭𝗲𝗮𝗹𝗮𝗻𝗱 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-09:10 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(15-12-2026-01:30 00 pm)",
+    "Title": "𝗨𝗴𝗮𝗻𝗱𝗮 🆚 𝗜𝘁𝗮𝗹𝘆 । Watch on FanCode",
+    "Subtitle": "𝗜𝗖𝗖 𝗖𝗿𝗶𝗰𝗸𝗲𝘁 𝗪𝗼𝗿𝗹𝗱 𝗖𝘂𝗽 𝗤𝘂𝗮𝗹𝗶𝗳𝗶𝗲𝗿 𝗣𝗹𝗮𝘆-𝗼𝗳𝗳 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251192_53172_UGA_ITA_FC-Web.png"
+  },
+  {
+    "Date & Time": "15-12-2026-09:10 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(15-12-2026-01:30 00 pm)",
+    "Title": "𝗨𝗻𝗶𝘁𝗲𝗱 𝗔𝗿𝗮𝗯 𝗘𝗺𝗶𝗿𝗮𝘁𝗲𝘀 🆚 𝗞𝘂𝘄𝗮𝗶𝘁 । Watch on FanCode",
+    "Subtitle": "𝗜𝗖𝗖 𝗖𝗿𝗶𝗰𝗸𝗲𝘁 𝗪𝗼𝗿𝗹𝗱 𝗖𝘂𝗽 𝗤𝘂𝗮𝗹𝗶𝗳𝗶𝗲𝗿 𝗣𝗹𝗮𝘆-𝗼𝗳𝗳 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251193_53172_UAE_KUW_FC-Web.png"
+  },
+  {
+    "Date & Time": "15-12-2026-10:25 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(15-12-2026-02:45 00 pm)",
+    "Title": "𝗦𝗿𝗶 𝗟𝗮𝗻𝗸𝗮 𝗪𝗼𝗺𝗲𝗻 🆚 𝗔𝘂𝘀𝘁𝗿𝗮𝗹𝗶𝗮 𝗪𝗼𝗺𝗲𝗻 । Watch on SonyLiv",
+    "Subtitle": "𝗔𝘂𝘀𝘁𝗿𝗮𝗹𝗶𝗮 𝗪𝗼𝗺𝗲𝗻 𝗧𝗼𝘂𝗿 𝗼𝗳 𝗦𝗿𝗶 𝗟𝗮𝗻𝗸𝗮 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-10:25 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗜𝗻𝗱𝗶𝗮 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 🆚 𝗧𝗵𝗮𝗶𝗹𝗮𝗻𝗱 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 । Watch on T Sports",
+    "Subtitle": "𝗔𝗖𝗖 𝗪𝗼𝗺𝗲𝗻'𝘀 𝗨𝟭𝟵 𝗔𝘀𝗶𝗮 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-02:10 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(15-12-2026-04:00 00 pm)",
+    "Title": "𝗕𝗿𝗶𝘀𝗯𝗮𝗻𝗲 𝗛𝗲𝗮𝘁 🆚 𝗦𝘆𝗱𝗻𝗲𝘆 𝗦𝗶𝘅𝗲𝗿𝘀 । Watch on FanCode / tapmad",
+    "Subtitle": "𝗕𝗶𝗴 𝗕𝗮𝘀𝗵 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-web.jpg"
+  },
+  {
+    "Date & Time": "15-12-2026-02:25 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗱𝗲𝗹𝗮𝗶𝗱𝗲 𝗨𝗻𝗶𝘁𝗲𝗱 🆚 𝗕𝗿𝗶𝘀𝗯𝗮𝗻𝗲 𝗥𝗼𝗮𝗿 । Watch on FanCode",
+    "Subtitle": "𝗔𝘂𝘀𝘁𝗿𝗮𝗹𝗶𝗮𝗻 𝗔-𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4249839_53101_ADL_BRB_fc-Web_1792223292102.jpg"
+  },
+  {
+    "Date & Time": "15-12-2026-02:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗣𝗮𝗸𝗶𝘀𝘁𝗮𝗻 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 🆚 𝗜𝗻𝗱𝗼𝗻𝗲𝘀𝗶𝗮 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 । Watch on T Sports",
+    "Subtitle": "𝗔𝗖𝗖 𝗪𝗼𝗺𝗲𝗻'𝘀 𝗨𝟭𝟵 𝗔𝘀𝗶𝗮 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-08:45 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗹-𝗛𝗮𝘇𝗲𝗺 𝗙𝗖 🆚 𝗔𝗹-𝗤𝗮𝗱𝘀𝗶𝗮𝗵 𝗙𝗖 । Watch on FanCode",
+    "Subtitle": "𝗥𝗼𝘀𝗵𝗻 𝗦𝗮𝘂𝗱𝗶 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4250993_53025_HAZ_ALQ_FC-Web_1795077036357.png"
+  },
+  {
+    "Date & Time": "15-12-2026-11:25 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗹-𝗔𝗵𝗹𝗶 𝗦𝗮𝘂𝗱𝗶 𝗙𝗖 🆚 𝗘𝘁𝘁𝗶𝗳𝗮𝗾 𝗙𝗖 । Watch on FanCode",
+    "Subtitle": "𝗥𝗼𝘀𝗵𝗻 𝗦𝗮𝘂𝗱𝗶 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4250994_53025_AAS_ETT_FC-Web_1795077036222.png"
+  },
+  {
+    "Date & Time": "15-12-2026-11:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-04:15 00 am)",
+    "Title": "𝗪𝗲𝘀𝘁 𝗜𝗻𝗱𝗶𝗲𝘀 𝗪𝗼𝗺𝗲𝗻 🆚 𝗣𝗮𝗸𝗶𝘀𝘁𝗮𝗻 𝗪𝗼𝗺𝗲𝗻 । Watch on FanCode",
+    "Subtitle": "𝗣𝗮𝗸𝗶𝘀𝘁𝗮𝗻 𝗪𝗼𝗺𝗲𝗻 𝗧𝗼𝘂𝗿 𝗼𝗳 𝗪𝗲𝘀𝘁 𝗜𝗻𝗱𝗶𝗲𝘀 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png"
+  },
+  {
+    "Date & Time": "15-12-2026-11:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗭𝗮𝗺𝗼𝗿𝗮 𝗖𝗙 🆚 𝗥𝗲𝗮𝗹 𝗕𝗲𝘁𝗶𝘀 । Watch on FanCode",
+    "Subtitle": "𝗦𝗽𝗮𝗻𝗶𝘀𝗵 𝗖𝗼𝗽𝗮 𝗱𝗲𝗹 𝗥𝗲𝘆 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅𝗘𝗡𝗧 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "15-12-2026-11:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗖𝗘 𝗘𝘂𝗿𝗼𝗽𝗮 🆚 𝗠𝗮𝗹𝗮𝗴𝗮 । Watch on FanCode",
+    "Subtitle": "𝗦𝗽𝗮𝗻𝗶𝘀𝗵 𝗖𝗼𝗽𝗮 𝗱𝗲𝗹 𝗥𝗲𝘆 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-03:00 00 am)",
+    "Title": "𝗠𝗮𝗻𝗰𝗵𝗲𝘀𝘁𝗲𝗿 𝗖𝗶𝘁𝘆 🆚 𝗕𝗿𝗮𝗱𝗳𝗼𝗿𝗱 𝗖𝗶𝘁𝘆 । Watch on FanCode",
+    "Subtitle": "𝗘𝗻𝗴𝗹𝗶𝘀𝗵 𝗟𝗲𝗮𝗴𝘂𝗲 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅𝗘𝗡𝗧 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-01:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗙𝗖 𝗖𝗮𝗿𝘁𝗮𝗴𝗲𝗻𝗮 🆚 𝗦𝗲𝘃𝗶𝗹𝗹𝗮 𝗙𝗖 । Watch on FanCode",
+    "Subtitle": "𝗦𝗽𝗮𝗻𝗶𝘀𝗵 𝗖𝗼𝗽𝗮 𝗱𝗲𝗹 𝗥𝗲𝘆 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅𝗘𝗡𝗧 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-01:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗻𝘁𝗲𝗾𝘂𝗲𝗿𝗮 𝗖𝗙 🆚 𝗩𝗶𝗹𝗹𝗮𝗿𝗿𝗲𝗮𝗹 𝗖𝗙 । Watch on FanCode",
+    "Subtitle": "𝗦𝗽𝗮𝗻𝗶𝘀𝗵 𝗖𝗼𝗽𝗮 𝗱𝗲𝗹 𝗥𝗲𝘆 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-01:55 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-03:00 00 am)",
+    "Title": "𝗥𝗲𝗮𝗹 𝗭𝗮𝗿𝗮𝗴𝗼𝘇𝗮 🆚 𝗙𝗖 𝗕𝗮𝗿𝗰𝗲𝗹𝗼𝗻𝗮 । Watch on FanCode",
+    "Subtitle": "𝗦𝗽𝗮𝗻𝗶𝘀𝗵 𝗖𝗼𝗽𝗮 𝗱𝗲𝗹 𝗥𝗲𝘆 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-05:55 00 am",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗦𝗼𝘂𝘁𝗵 𝗔𝘂𝘀𝘁𝗿𝗮𝗹𝗶𝗮𝗻 𝗦𝗰𝗼𝗿𝗽𝗶𝗼𝗻𝘀 🆚 𝗪𝗲𝘀𝘁𝗲𝗿𝗻 𝗔𝘂𝘀𝘁𝗿𝗮𝗹𝗶𝗮 𝗪𝗼𝗺𝗲𝗻 । Watch on FanCode",
+    "Subtitle": "𝗪𝗼𝗺𝗲𝗻'𝘀 𝗡𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗖𝗿𝗶𝗰𝗸𝗲𝘁 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg"
+  },
+  {
+    "Date & Time": "16-12-2026-10:25 00 am",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-12:15 00 pm)",
+    "Title": "𝗕𝗮𝗻𝗴𝗹𝗮𝗱𝗲𝘀𝗵 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 🆚 𝗨𝗻𝗶𝘁𝗲𝗱 𝗔𝗿𝗮𝗯 𝗘𝗺𝗶𝗿𝗮𝘁𝗲𝘀 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 । Watch on T Sports",
+    "Subtitle": "𝗔𝗖𝗖 𝗪𝗼𝗺𝗲𝗻'𝘀 𝗨𝟭𝟵 𝗔𝘀𝗶𝗮 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🅩𝗘𝗡𝗧 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-01:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-06:15 00 pm)",
+    "Title": "𝗦𝗼𝘂𝘁𝗵 𝗔𝗳𝗿𝗶𝗰𝗮 𝗪𝗼𝗺𝗲𝗻 🆚 𝗜𝗻𝗱𝗶𝗮 𝗪𝗼𝗺𝗲𝗻",
+    "Subtitle": "𝗜𝗻𝗱𝗶𝗮 𝗪𝗼𝗺𝗲𝗻 𝗧𝗼𝘂𝗿 𝗼𝗳 𝗦𝗼𝘂𝘁𝗵 𝗔𝗳𝗿𝗶𝗰𝗮 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-02:10 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-04:00 00 pm)",
+    "Title": "𝗦𝘆𝗱𝗻𝗲𝘆 𝗧𝗵𝘂𝗻𝗱𝗲𝗿 🆚 𝗔𝗱𝗲𝗹𝗮𝗶𝗱𝗲 𝗦𝘁𝗿𝗶𝗸𝗲𝗿𝘀 । Watch on tapmad",
+    "Subtitle": "𝗕𝗶𝗴 𝗕𝗮𝘀𝗵 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-02:25 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-06:45 00 pm)",
+    "Title": "𝗜𝗻𝗱𝗶𝗮 🆚 𝗦𝗿𝗶 𝗟𝗮𝗻𝗸𝗮",
+    "Subtitle": "𝗦𝗿𝗶 𝗟𝗮𝗻𝗸𝗮 𝗧𝗼𝘂𝗿 𝗼𝗳 𝗜𝗻𝗱𝗶𝗮 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-02:55 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗦𝗿𝗶 𝗟𝗮𝗻𝗸𝗮 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 🆚 𝗡𝗲𝗽𝗮𝗹 𝗪𝗼𝗺𝗲𝗻 𝗨𝟭𝟵 । Watch on T Sports",
+    "Subtitle": "𝗔𝗖𝗖 𝗪𝗼𝗺𝗲𝗻'𝘀 𝗨𝟭𝟵 𝗔𝘀𝗶𝗮 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-08:25 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗹-𝗙𝗮𝘁𝗲𝗵 𝗦𝗖 🆚 𝗔𝗹-𝗞𝗵𝗼𝗹𝗼𝗼𝗱",
+    "Subtitle": "𝗥𝗼𝘀𝗵𝗻 𝗦𝗮𝘂𝗱𝗶 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-08:40 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗹-𝗦𝗵𝗮𝗯𝗮𝗯 𝗙𝗖 🆚 𝗡𝗘𝗢𝗠",
+    "Subtitle": "𝗥𝗼𝘀𝗵𝗻 𝗦𝗮𝘂𝗱𝗶 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-09:55 00 pm",
+    "multipleTimeRun": "On",
+    "multipleTime": "(16-12-2026-11:00 00 pm)",
+    "Title": "𝗣𝗮𝗿𝗶𝘀 𝗦𝗮𝗶𝗻𝘁-𝗚𝗲𝗿𝗺𝗮𝗶𝗻 🆚 𝗠𝗮𝗺𝗲𝗹𝗼𝗱𝗶 𝗦𝘂𝗻𝗱𝗼𝘄𝗻𝘀",
+    "Subtitle": "𝗙𝗜𝗙𝗔 𝗜𝗻𝘁𝗲𝗿𝗰𝗼𝗻𝘁𝗶𝗻𝗲𝗻𝘁𝗮𝗹 𝗖𝘂𝗽 𝟮𝟬𝟮𝟲 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
+  {
+    "Date & Time": "16-12-2026-11:25 00 pm",
+    "multipleTimeRun": "Off",
+    "multipleTime": "",
+    "Title": "𝗔𝗹-𝗙𝗮𝘆𝗵𝗮 𝗙𝗖 🆚 𝗔𝗹-𝗡𝗮𝘀𝘀𝗿 𝗙𝗖",
+    "Subtitle": "𝗥𝗼𝘀𝗵𝗻 𝗦𝗮𝘂𝗱𝗶 𝗟𝗲𝗮𝗴𝘂𝗲 𝟮𝟬𝟮𝟲/𝟮𝟳 | Select 🅻🅸🆅🅴 🅴🆅🅴🅽🆃 Button, 𝚂𝚑𝚊𝚛𝚎 𝚘𝚞𝚛 𝚊𝚙𝚙𝚜 𝚠𝚒𝚝𝚑 𝚢𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚏𝚊𝚖𝚒𝚕𝚢. 𝙴𝚟𝚎𝚛𝚢 𝚜𝚑𝚊𝚛𝚎 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞 𝚒𝚜 𝚟𝚎𝚛𝚢 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚘 𝚞𝚜, 𝚜𝚘 𝚙𝚕𝚎𝚊𝚜𝚎 𝚜𝚞𝚙𝚙𝚘𝚛𝚝 𝚊𝚗𝚍 𝚎𝚗𝚌𝚘𝚞𝚛𝚊𝚐𝚎 𝚞𝚜. 𝙹𝚘𝚒𝚗 𝚘𝚞𝚛 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖 𝚌𝚑𝚊𝚗𝚗𝚎𝚕.",
+    "Image": "https://raw.githubusercontent.com/samnite2290/img/gh-pages/HOME/HOME-LIVE-EVENT.png"
+  },
 
 
 

@@ -825,9 +825,17 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Canada",
+    "button_name": "Canada 1",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Canada.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Canada/LiveTV.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Canada 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Canada.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
   },
 
 
@@ -859,9 +867,25 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "China",
-    "button_image_url": "https://i.postimg.cc/9fsjpDrP/image.jpg",
+    "button_name": "China 1",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/China.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "China 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/China.jpg",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/China.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Chile",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Chile.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/cl.m3u"
   },
   {
     "Auto_Update": "On",
@@ -875,33 +899,50 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Cyprus",
-    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Cyprus.jpg",
-    "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_cyprus.m3u8"
+    "button_name": "Colombia",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Colombia.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/co.m3u"
   },
   {
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Czech",
-    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Czech.jpg",
+    "button_name": "Czechia 1",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Czechia.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/cz.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Czechia 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Czechia.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_czech_republic.m3u8"
   },
   {
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "Denmark",
-    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Denmark.jpg",
-    "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_denmark.m3u8"
+    "button_name": "Cyprus",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Cyprus.jpg",
+    "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_cyprus.m3u8"
+  },
+
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Denmark 1",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Denmark.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/dk.m3u"
   },
   {
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
-    "button_name": "France",
-    "button_image_url": "https://i.postimg.cc/4ySv7R8k/image.jpg",
-    "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/France.m3u"
+    "button_name": "Denmark 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Denmark.jpg",
+    "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_denmark.m3u8"
   },
   {
     "Auto_Update": "On",
@@ -909,7 +950,7 @@
     "group_name": "COUNTRY",
     "button_name": "Egypt 1",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Egypt.jpg",
-    "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Egypt/LiveTV.m3u"
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/eg.m3u"
   },
   {
     "Auto_Update": "On",
@@ -917,7 +958,40 @@
     "group_name": "COUNTRY",
     "button_name": "Egypt 2",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Egypt.jpg",
+    "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Egypt/LiveTV.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Egypt 3",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Egypt.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/Free-TV/IPTV/refs/heads/master/playlists/playlist_egypt.m3u8"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Finland",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/refs/heads/gh-pages/COUNTRY/Finland.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/fi.m3u"
+  },
+  
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "France 1",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/France.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "France 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/France.jpg",
+    "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/France.m3u"
   },
   {
     "Auto_Update": "On",

@@ -885,6 +885,14 @@
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
+    "button_name": "Italy",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Italy.jpg",
+    "button_playlist_url": "https://iptv-org.github.io/iptv/countries/it.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
     "button_name": "Japan 1",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Japan.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/TvJapan/terebi/refs/heads/main/JP.m3u"

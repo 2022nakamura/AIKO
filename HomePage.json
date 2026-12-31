@@ -186,6 +186,14 @@
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Sun_TV.png",
     "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Sun-Network.m3u"
     },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "OTT PLATFORMS",
+    "button_name": "Jio (Only Indian)",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/HOME/Jio-TV-Only-Indian.png",
+    "button_playlist_url": "https://raw.githubusercontent.com/pocket-tamil/m3u_source/refs/heads/main/alex.m3u"
+    },
     {
     "Auto_Update": "On",
     "Sync": "Off",

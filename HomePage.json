@@ -1284,13 +1284,21 @@
     "group_name": "COUNTRY",
     "button_name": "Nepal 1",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Nepal.jpg",
-    "button_playlist_url": "https://raw.githubusercontent.com/sapkotaprabesh/tv/main/nettv.m3u"
+    "button_playlist_url": "https://sawarid-proxy-ksa.pages.dev/Country/Nepal.m3u"
   },
   {
     "Auto_Update": "On",
     "Sync": "Off",
     "group_name": "COUNTRY",
     "button_name": "Nepal 2",
+    "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Nepal.jpg",
+    "button_playlist_url": "https://raw.githubusercontent.com/sapkotaprabesh/tv/main/nettv.m3u"
+  },
+  {
+    "Auto_Update": "On",
+    "Sync": "Off",
+    "group_name": "COUNTRY",
+    "button_name": "Nepal 3",
     "button_image_url": "https://raw.githubusercontent.com/2022nakamura/IMG/gh-pages/COUNTRY/Nepal.jpg",
     "button_playlist_url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/main/LiveTV/Nepal/LiveTV.m3u"
   },
